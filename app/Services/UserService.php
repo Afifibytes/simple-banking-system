@@ -14,6 +14,7 @@ class UserService
     public function __construct(
         private UserRepositoryInterface $userRepository
     ) {}
+
     /**
      * Create a new user account.
      */
